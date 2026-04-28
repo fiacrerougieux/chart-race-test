@@ -1,0 +1,281 @@
+year,name,value
+1999,Wind,0
+1999,Gas (CCGT),1388.51
+1999,Coal (Brown),3894.42
+1999,Gas (Steam),3594.77
+1999,Imports,0
+1999,Solar (Rooftop),0
+1999,Gas (OCGT),47.33
+1999,Solar (Utility),0
+1999,Gas (Reciprocating),0
+1999,Battery (Discharge),0
+2000,Wind,0
+2000,Gas (CCGT),1472.2
+2000,Coal (Brown),4593.41
+2000,Gas (Steam),3440.5
+2000,Imports,0
+2000,Solar (Rooftop),0
+2000,Gas (OCGT),599.42
+2000,Solar (Utility),0
+2000,Gas (Reciprocating),0
+2000,Battery (Discharge),0
+2001,Wind,0
+2001,Gas (CCGT),3777.41
+2001,Coal (Brown),4373.15
+2001,Gas (Steam),2610.35
+2001,Imports,0
+2001,Solar (Rooftop),0
+2001,Gas (OCGT),510.17
+2001,Solar (Utility),0
+2001,Gas (Reciprocating),0
+2001,Battery (Discharge),0
+2002,Wind,0
+2002,Gas (CCGT),4027.7
+2002,Coal (Brown),4210.85
+2002,Gas (Steam),2583.33
+2002,Imports,0
+2002,Solar (Rooftop),0
+2002,Gas (OCGT),675.83
+2002,Solar (Utility),0
+2002,Gas (Reciprocating),0
+2002,Battery (Discharge),0
+2003,Wind,0
+2003,Gas (CCGT),3211.77
+2003,Coal (Brown),4173.41
+2003,Gas (Steam),2059.1
+2003,Imports,0
+2003,Solar (Rooftop),0
+2003,Gas (OCGT),593.48
+2003,Solar (Utility),0
+2003,Gas (Reciprocating),0
+2003,Battery (Discharge),0
+2004,Wind,0
+2004,Gas (CCGT),1877.06
+2004,Coal (Brown),4679.03
+2004,Gas (Steam),3308.77
+2004,Imports,0
+2004,Solar (Rooftop),0
+2004,Gas (OCGT),645.39
+2004,Solar (Utility),0
+2004,Gas (Reciprocating),0
+2004,Battery (Discharge),0
+2005,Wind,0
+2005,Gas (CCGT),2697.39
+2005,Coal (Brown),4839.34
+2005,Gas (Steam),2411.85
+2005,Imports,0
+2005,Solar (Rooftop),0
+2005,Gas (OCGT),429.23
+2005,Solar (Utility),0
+2005,Gas (Reciprocating),0
+2005,Battery (Discharge),0
+2006,Wind,0
+2006,Gas (CCGT),3355.82
+2006,Coal (Brown),4680.62
+2006,Gas (Steam),2380.65
+2006,Imports,0
+2006,Solar (Rooftop),0
+2006,Gas (OCGT),517.94
+2006,Solar (Utility),0
+2006,Gas (Reciprocating),0
+2006,Battery (Discharge),0
+2007,Wind,0
+2007,Gas (CCGT),4323.2
+2007,Coal (Brown),5159.69
+2007,Gas (Steam),3415.56
+2007,Imports,0
+2007,Solar (Rooftop),0
+2007,Gas (OCGT),364.58
+2007,Solar (Utility),0
+2007,Gas (Reciprocating),0
+2007,Battery (Discharge),0
+2008,Wind,0
+2008,Gas (CCGT),4605.51
+2008,Coal (Brown),4775.02
+2008,Gas (Steam),2892.67
+2008,Imports,0
+2008,Solar (Rooftop),0
+2008,Gas (OCGT),323.01
+2008,Solar (Utility),0
+2008,Gas (Reciprocating),0
+2008,Battery (Discharge),0
+2009,Wind,1366.57
+2009,Gas (CCGT),4351.21
+2009,Coal (Brown),4689.96
+2009,Gas (Steam),2130.54
+2009,Imports,531.55
+2009,Solar (Rooftop),0
+2009,Gas (OCGT),473.95
+2009,Solar (Utility),0
+2009,Gas (Reciprocating),0
+2009,Battery (Discharge),0
+2010,Wind,2478.75
+2010,Gas (CCGT),3988.01
+2010,Coal (Brown),4540.36
+2010,Gas (Steam),2352.82
+2010,Imports,1178.2
+2010,Solar (Rooftop),0
+2010,Gas (OCGT),416.33
+2010,Solar (Utility),0
+2010,Gas (Reciprocating),0
+2010,Battery (Discharge),0
+2011,Wind,3354.88
+2011,Gas (CCGT),3834.04
+2011,Coal (Brown),3279.36
+2011,Gas (Steam),2389.34
+2011,Imports,1428.68
+2011,Solar (Rooftop),0
+2011,Gas (OCGT),262.26
+2011,Solar (Utility),0
+2011,Gas (Reciprocating),0
+2011,Battery (Discharge),0
+2012,Wind,3664.17
+2012,Gas (CCGT),4333.42
+2012,Coal (Brown),2790.11
+2012,Gas (Steam),2425.27
+2012,Imports,1168.83
+2012,Solar (Rooftop),0
+2012,Gas (OCGT),150.46
+2012,Solar (Utility),0
+2012,Gas (Reciprocating),0
+2012,Battery (Discharge),0
+2013,Wind,3771.66
+2013,Gas (CCGT),3554.86
+2013,Coal (Brown),1907.83
+2013,Gas (Steam),2010.36
+2013,Imports,2150.07
+2013,Solar (Rooftop),0
+2013,Gas (OCGT),407.72
+2013,Solar (Utility),0
+2013,Gas (Reciprocating),0
+2013,Battery (Discharge),0
+2014,Wind,4077.24
+2014,Gas (CCGT),3079.8
+2014,Coal (Brown),2591.82
+2014,Gas (Steam),1620.73
+2014,Imports,1758.51
+2014,Solar (Rooftop),0
+2014,Gas (OCGT),557.84
+2014,Solar (Utility),0
+2014,Gas (Reciprocating),0
+2014,Battery (Discharge),0
+2015,Wind,4215.19
+2015,Gas (CCGT),1898.18
+2015,Coal (Brown),2700.29
+2015,Gas (Steam),2189.99
+2015,Imports,2179.51
+2015,Solar (Rooftop),0
+2015,Gas (OCGT),405.84
+2015,Solar (Utility),0
+2015,Gas (Reciprocating),0
+2015,Battery (Discharge),0
+2016,Wind,4559.96
+2016,Gas (CCGT),1364.01
+2016,Coal (Brown),1308.13
+2016,Gas (Steam),2748.99
+2016,Imports,2639.12
+2016,Solar (Rooftop),443.7
+2016,Gas (OCGT),415.73
+2016,Solar (Utility),0
+2016,Gas (Reciprocating),0
+2016,Battery (Discharge),0
+2017,Wind,4880.86
+2017,Gas (CCGT),3841.62
+2017,Coal (Brown),0
+2017,Gas (Steam),2917.37
+2017,Imports,1555.82
+2017,Solar (Rooftop),1020.34
+2017,Gas (OCGT),477.67
+2017,Solar (Utility),0
+2017,Gas (Reciprocating),0
+2017,Battery (Discharge),2.64
+2018,Wind,5689.9
+2018,Gas (CCGT),3310.1
+2018,Coal (Brown),0
+2018,Gas (Steam),2520.09
+2018,Imports,1396.5
+2018,Solar (Rooftop),1209.96
+2018,Gas (OCGT),512.54
+2018,Solar (Utility),120.93
+2018,Gas (Reciprocating),0
+2018,Battery (Discharge),40.11
+2019,Wind,5682.48
+2019,Gas (CCGT),4043.46
+2019,Coal (Brown),0
+2019,Gas (Steam),2628.72
+2019,Imports,696.37
+2019,Solar (Rooftop),1526.76
+2019,Gas (OCGT),473.2
+2019,Solar (Utility),431.28
+2019,Gas (Reciprocating),59.07
+2019,Battery (Discharge),45.24
+2020,Wind,5844.81
+2020,Gas (CCGT),3334.55
+2020,Coal (Brown),0
+2020,Gas (Steam),1778.51
+2020,Imports,978.56
+2020,Solar (Rooftop),1834.7
+2020,Gas (OCGT),253.94
+2020,Solar (Utility),571.53
+2020,Gas (Reciprocating),390.18
+2020,Battery (Discharge),62.24
+2021,Wind,5726.81
+2021,Gas (CCGT),2467.56
+2021,Coal (Brown),0
+2021,Gas (Steam),1366.75
+2021,Imports,1470.93
+2021,Solar (Rooftop),2240.16
+2021,Gas (OCGT),264.04
+2021,Solar (Utility),670.5
+2021,Gas (Reciprocating),300.62
+2021,Battery (Discharge),92.0
+2022,Wind,6527.69
+2022,Gas (CCGT),2098.81
+2022,Coal (Brown),0
+2022,Gas (Steam),1003.08
+2022,Imports,1449.37
+2022,Solar (Rooftop),2440.43
+2022,Gas (OCGT),404.52
+2022,Solar (Utility),731.07
+2022,Gas (Reciprocating),359.54
+2022,Battery (Discharge),80.76
+2023,Wind,6301.98
+2023,Gas (CCGT),2035.78
+2023,Coal (Brown),0
+2023,Gas (Steam),496.9
+2023,Imports,1626.48
+2023,Solar (Rooftop),2871.29
+2023,Gas (OCGT),418.82
+2023,Solar (Utility),856.84
+2023,Gas (Reciprocating),196.48
+2023,Battery (Discharge),92.88
+2024,Wind,6398.36
+2024,Gas (CCGT),1793.79
+2024,Coal (Brown),0
+2024,Gas (Steam),873.35
+2024,Imports,1453.5
+2024,Solar (Rooftop),3212.66
+2024,Gas (OCGT),459.06
+2024,Solar (Utility),976.32
+2024,Gas (Reciprocating),344.09
+2024,Battery (Discharge),165.56
+2025,Wind,7113.46
+2025,Gas (CCGT),1415.6
+2025,Coal (Brown),0
+2025,Gas (Steam),750.3
+2025,Imports,1745.54
+2025,Solar (Rooftop),3439.74
+2025,Gas (OCGT),454.81
+2025,Solar (Utility),850.56
+2025,Gas (Reciprocating),402.66
+2025,Battery (Discharge),347.07
+2026,Wind,1706.15
+2026,Gas (CCGT),231.07
+2026,Coal (Brown),0
+2026,Gas (Steam),123.56
+2026,Imports,614.02
+2026,Solar (Rooftop),1099.83
+2026,Gas (OCGT),65.84
+2026,Solar (Utility),197.75
+2026,Gas (Reciprocating),58.91
+2026,Battery (Discharge),110.27
